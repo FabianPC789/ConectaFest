@@ -10,7 +10,7 @@ const eventos = [
         lugar: "Lima",
         fecha: "15 de Agosto 2026",
         rating: "9.8",
-        imagen: "https://picsum.photos/800/500?1",
+        imagen: "assets/images/concierto.jpg",
         detalles: [
             "Ingreso desde las 4:00 PM.",
             "Presentación de bandas emergentes.",
@@ -24,7 +24,7 @@ const eventos = [
         lugar: "Arequipa",
         fecha: "22 de Septiembre 2026",
         rating: "10",
-        imagen: "https://picsum.photos/800/500?2",
+        imagen: "assets/images/hackaton.jpg",
         detalles: [
             "Registro de participantes.",
             "Formación de equipos.",
@@ -38,7 +38,7 @@ const eventos = [
         lugar: "Cusco",
         fecha: "10 de Octubre 2026",
         rating: "9.5",
-        imagen: "https://picsum.photos/800/500?3",
+        imagen: "assets/images/pc2.jpg",
         detalles: [
             "Exhibiciones artísticas.",
             "Danzas típicas.",
@@ -52,7 +52,7 @@ const eventos = [
         lugar: "Trujillo",
         fecha: "5 de Noviembre 2026",
         rating: "9.2",
-        imagen: "https://picsum.photos/800/500?4",
+        imagen: "assets/images/pc3.jpg",
         detalles: [
             "Exposición de emprendimientos.",
             "Charlas empresariales.",
@@ -66,7 +66,7 @@ const eventos = [
         lugar: "Lima",
         fecha: "18 de Julio 2026",
         rating: "9.7",
-        imagen: "https://picsum.photos/800/500?5",
+        imagen: "assets/images/pc4.jpg",
         detalles: [
             "Concurso de cosplay.",
             "Torneos de videojuegos.",
@@ -80,7 +80,7 @@ const eventos = [
         lugar: "Lima",
         fecha: "12 de Agosto 2026",
         rating: "9.9",
-        imagen: "https://picsum.photos/800/500?6",
+        imagen: "assets/images/pc5.jpg",
         detalles: [
             "Charlas de emprendedores.",
             "Networking.",
@@ -94,7 +94,7 @@ const eventos = [
         lugar: "Cusco",
         fecha: "30 de Agosto 2026",
         rating: "9.4",
-        imagen: "https://picsum.photos/800/500?7",
+        imagen: "assets/images/pc6.jpg",
         detalles: [
             "Danzas tradicionales.",
             "Concursos juveniles.",
@@ -108,7 +108,7 @@ const eventos = [
         lugar: "Arequipa",
         fecha: "15 de Septiembre 2026",
         rating: "9.8",
-        imagen: "https://picsum.photos/800/500?8",
+        imagen: "assets/images/pc7.jpg",
         detalles: [
             "Robótica.",
             "Inteligencia Artificial.",
@@ -122,7 +122,7 @@ const eventos = [
         lugar: "Trujillo",
         fecha: "10 de Octubre 2026",
         rating: "9.6",
-        imagen: "https://picsum.photos/800/500?9",
+        imagen: "assets/images/pc8.jpg",
         detalles: [
             "Degustaciones.",
             "Chefs invitados.",
@@ -136,7 +136,7 @@ const eventos = [
         lugar: "Lima",
         fecha: "5 de Noviembre 2026",
         rating: "10",
-        imagen: "https://picsum.photos/800/500?10",
+        imagen: "assets/images/pc9.jpg",
         detalles: [
             "Torneos eSports.",
             "Zona free play.",
